@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聲音複製與虛擬人像影片生成</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Very light blue-gray background */
+            color: #334155; /* Dark slate gray text */
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+        .section-title {
+            color: #1a202c; /* Darker, almost black for titles */
+            font-weight: 700;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1.5rem; /* Even more rounded corners */
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); /* Stronger, more elegant shadow */
+            transition: transform 0.3s ease-in-out;
+        }
+        .card:hover {
+            transform: translateY(-5px); /* Subtle lift on hover */
+        }
+        .button-primary {
+            background-image: linear-gradient(to right, #6366f1, #3b82f6); /* Gradient blue button */
+            color: #ffffff;
+            padding: 1rem 2.5rem; /* Larger padding */
+            border-radius: 0.75rem; /* More rounded button */
+            font-size: 1.125rem; /* Larger font size */
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(99, 102, 241, 0.4); /* Shadow for button */
+        }
+        .button-primary:hover {
+            background-image: linear-gradient(to right, #4f46e5, #2563eb); /* Darker gradient on hover */
+            box-shadow: 0 8px 20px rgba(99, 102, 241, 0.6);
+            transform: translateY(-2px);
+        }
+        .software-link {
+            color: #4f46e5; /* Deeper blue for links */
+            text-decoration: none; /* No underline by default */
+            border-bottom: 2px solid #a5b4fc; /* Subtle underline effect */
+            transition: all 0.3s ease;
+        }
+        .software-link:hover {
+            color: #3b82f6;
+            border-bottom-color: #3b82f6; /* Highlight underline on hover */
+        }
+        .step-icon {
+            font-size: 3rem; /* Large icons for steps */
+            color: #6366f1; /* Primary color for icons */
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <div class="container mx-auto px-4 py-16">
+        <!-- Header Section -->
+        <header class="text-center mb-20">
+            <h1 class="text-6xl section-title mb-6 leading-tight">
+                聲音複製與虛擬人像影片生成
+            </h1>
+            <p class="text-2xl text-gray-600 max-w-3xl mx-auto">
+                將您的聲音與虛擬人像結合，創造獨一無二的數位內容，開啟全新的溝通與表達方式！
+            </p>
+        </header>
+
+        <!-- Introduction Section -->
+        <section class="mb-20">
+            <div class="card p-10 md:p-16 text-center">
+                <h2 class="text-4xl section-title mb-8">
+                    什麼是聲音複製與虛擬人像影片？
+                </h2>
+                <p class="text-xl leading-relaxed text-gray-700 mb-8 max-w-4xl mx-auto">
+                    聲音複製與虛擬人像影片生成技術，讓您能夠將自己的聲音「克隆」下來，並應用到一個虛擬的數位人像上。這個虛擬人像會根據您的聲音內容，自動進行精準的對嘴動作，最終生成一段生動逼真的影片。這項技術在教育、行銷、娛樂等領域都有著廣泛的應用潛力，為內容創作帶來無限可能。
+                </p>
+                <div class="text-6xl text-blue-500">✨</div> <!-- Decorative element -->
+            </div>
+        </section>
+
+        <!-- Step-by-Step Process Section -->
+        <section class="mb-20">
+            <h2 class="text-5xl section-title text-center mb-16">
+                製作流程：輕鬆三步驟
+            </h2>
+
+            <!-- Step 1: Voice Cloning & Text-to-Speech with ElevenLabs -->
+            <div class="card p-10 md:p-16 mb-16 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 md:pr-10 mb-8 md:mb-0 text-center md:text-left">
+                    <div class="step-icon">🎤</div>
+                    <h3 class="text-3xl section-title mb-5">
+                        步驟一：聲音複製與文字轉語音 (使用 ElevenLabs)
+                    </h3>
+                    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+                        這是整個過程的基礎。您可以使用 <strong class="text-indigo-600">ElevenLabs</strong> 等軟體來處理聲音克隆。您需要提供一段清晰、無噪音的語音樣本，讓AI模型學習您的音色、語調和說話風格。完成聲音模型建立後，您也可以利用 ElevenLabs 的文字轉語音功能，將您想說的文字內容轉換成帶有您聲音特徵的音頻檔案。
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li>使用 <a href="https://elevenlabs.io/" target="_blank" class="software-link">ElevenLabs</a> 進行聲音克隆</li>
+                        <li>高品質錄音設備與安靜環境是關鍵</li>
+                        <li>建議錄製5-10分鐘的語音樣本</li>
+                        <li>利用 ElevenLabs 將文字轉換為您的聲音檔</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 flex justify-center items-center">
+                    <img src="images/voice_cloning_tts.png" alt="麥克風與聲音波形示意圖" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+
+            <!-- Step 2: Virtual Avatar Generation with TensorArt or Personal Photos -->
+            <div class="card p-10 md:p-16 mb-16 flex flex-col md:flex-row-reverse items-center gap-10">
+                <div class="md:w-1/2 md:pl-10 mb-8 md:mb-0 text-center md:text-left">
+                    <div class="step-icon">👤</div>
+                    <h3 class="text-3xl section-title mb-5">
+                        步驟二：虛擬人像生成 (使用 TensorArt 或個人照片)
+                    </h3>
+                    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+                        接下來是生成您的虛擬人像。您可以選擇使用 <strong class="text-indigo-600">TensorArt</strong> 等軟體來生成您所需的虛擬人物，這類工具通常提供多種風格和自定義選項。或者，如果您希望虛擬人像更具個人特色，也可以選擇上傳您自己的照片來創建。
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li>使用 <a href="https://tensor.art/" target="_blank" class="software-link">TensorArt</a> 生成虛擬人物</li>
+                        <li>或上傳您自己的照片作為虛擬人像</li>
+                        <li>確保人像清晰度與風格符合需求</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 flex justify-center items-center">
+                    <img src="images/virtual_avatar_generation.png" alt="虛擬角色或照片轉換示意圖" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+
+            <!-- Step 3: Lip-Sync Video Generation with Hedra -->
+            <div class="card p-10 md:p-16 flex flex-col md:flex-row items-center gap-10">
+                <div class="md:w-1/2 md:pr-10 mb-8 md:mb-0 text-center md:text-left">
+                    <div class="step-icon">🎬</div>
+                    <h3 class="text-3xl section-title mb-5">
+                        步驟三：對嘴影片生成 (使用 Hedra)
+                    </h3>
+                    <p class="text-lg leading-relaxed text-gray-700 mb-6">
+                        當您準備好聲音檔和虛擬人像後，就可以使用 <strong class="text-indigo-600">Hedra</strong> 這類軟體來生成對嘴影片。您只需將之前生成的聲音檔和虛擬人像導入 Hedra，系統會自動分析語音波形，並驅動虛擬人像的嘴部、面部表情，使其與語音內容完美同步，最終生成一段生動逼真的影片。
+                    </p>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2">
+                        <li>使用 <a href="https://www.hedra.com/" target="_blank" class="software-link">Hedra</a> 整合聲音與人像</li>
+                        <li>AI自動分析語音並驅動表情</li>
+                        <li>添加背景、音樂、字幕等元素</li>
+                        <li>高解析度影片輸出與預覽調整</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 flex justify-center items-center">
+                    <img src="images/lip_sync_video_generation.png" alt="影片編輯與對嘴動畫示意圖" class="rounded-xl shadow-lg w-full">
+                </div>
+            </div>
+        </section>
+
+        <!-- Applications Section -->
+        <section class="mb-20 text-center">
+            <h2 class="text-5xl section-title mb-12">
+                應用場景：無限可能
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="card p-8">
+                    <div class="text-5xl text-blue-500 mb-4">🎓</div>
+                    <h3 class="text-2xl section-title mb-4">教育訓練</h3>
+                    <p class="text-lg text-gray-700">
+                        製作生動的教學影片，讓虛擬講師用您的聲音授課，提升學習互動性與效率。
+                    </p>
+                </div>
+                <div class="card p-8">
+                    <div class="text-5xl text-blue-500 mb-4">📈</div>
+                    <h3 class="text-2xl section-title mb-4">品牌行銷</h3>
+                    <p class="text-lg text-gray-700">
+                        用品牌專屬的虛擬代言人，以熟悉的聲音傳達訊息，打造獨特的品牌形象。
+                    </p>
+                </div>
+                <div class="card p-8">
+                    <div class="text-5xl text-blue-500 mb-4">🎮</div>
+                    <h3 class="text-2xl section-title mb-4">娛樂內容</h3>
+                    <p class="text-lg text-gray-700">
+                        創作獨特的動畫短片、遊戲角色配音、虛擬偶像表演等，豐富數位娛樂體驗。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center">
+            <p class="text-3xl text-gray-700 mb-10">
+                準備好開始創造您的虛擬數位分身，探索內容創作的全新境界了嗎？
+            </p>
+            <a href="#" class="button-primary inline-block mb-4">
+                立即體驗
+            </a>
+            <p class="text-lg text-gray-600">此網頁是 Masky Wang 製作的</p>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-10 mt-20">
+        <p class="text-lg">&copy; 2025 虛擬人像影片生成。版權所有。</p>
+    </footer>
+</body>
+</html>
